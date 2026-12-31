@@ -16,16 +16,14 @@ I like following a problem from the first sign of trouble to a verified fix. Whe
 ## Featured projects
 
 <p align="center">
-  <a href="https://kadvora.com/en/"><img width="32%" src="./assets/portfolio.png" alt="Visit my portfolio"></a>
-  <a href="https://kadvora.com/en/projects/kadvora-project-manager/"><img width="32%" src="./assets/kpm.png" alt="Read the Kadvora Project Manager case study"></a>
-  <a href="https://kadvora.com/en/projects/locksonar/"><img width="32%" src="./assets/locksonar.png" alt="Read the LockSonar case study"></a>
+  <a href="https://kadvora.com/en/"><img width="48%" src="./assets/portfolio.png" alt="Visit my portfolio"></a>
+  <a href="https://kadvora.com/en/projects/locksonar/"><img width="48%" src="./assets/locksonar.png" alt="Read the LockSonar case study"></a>
 </p>
 
 My [**personal portfolio**](https://kadvora.com/en/) is where I explain the decisions behind my projects. I’ve made the [source code](https://github.com/kadvora/kadvora-portfolio) public so you can see how I built the site and its bilingual assistant.
 
-I also build open source tools at [**Kadvora**](https://github.com/kadvora). You can try both in your browser.
+I also build open source tools at [**Kadvora**](https://github.com/kadvora):
 
-- [**Kadvora Project Manager**](https://github.com/kadvora/kadvora-project-manager) runs coding agents in parallel. Each task gets its own Git worktree so you can review changes independently. [Explore the interactive office](https://kadvora.github.io/kadvora-project-manager/).
 - [**LockSonar**](https://github.com/kadvora/locksonar) checks which security patches a Magento or Mage-OS store has installed without changing its code. [Try the demo](https://kadvora.github.io/locksonar/).
 
 ## Experience and education
